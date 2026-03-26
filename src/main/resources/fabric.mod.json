@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "radiationmod",
+	"version": "${version}",
+	"name": "radiationmod",
+	"description": "This adds radiation and stuff to Minecraft!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/radiationmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.cookie.radiationmod.Radiationmod"
+		],
+		"fabric-datagen": [
+			"net.cookie.radiationmod.RadiationmodDataGenerator"
+		],
+		"client": [
+			"net.cookie.radiationmod.RadiationModClient"
+		]
+	},
+	"mixins": [
+		"radiationmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
